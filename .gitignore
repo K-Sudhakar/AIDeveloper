@@ -1,0 +1,6 @@
+# .NET build output
+bin/
+obj/
+*.onnx
+vocab.txt
+*.parquet
